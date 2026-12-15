@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>_Humanoid – Manager Dashboard</title>
+    <link rel="icon" type="image/svg" href="/assets/_Logo.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="styles-manager.css" />
+  </head>
+  <body>
+    <main id="managerDashboard" class="manager-page">
+      <section class="manager-shell">
+        <header class="manager-header">
+          <div>
+            <h1 class="manager-title">
+              <span class="brand">_Humanoid</span> Manager
+            </h1>
+            <p class="manager-subtitle">
+              View everyone who has requested early access through the landing
+              page form-group.
+            </p>
+          </div>
+          <div class="manager-actions">
+            <button id="refreshBtn" class="btn">↻ <span>Refresh</span></button>
+            <button
+              class="btn btn-primary"
+              onclick="window.location.href = 'index.html'"
+            >
+              ← Back to site
+            </button>
+          </div>
+        </header>
+
+        <div class="manager-toolbar">
+          <div class="manager-badge">
+            <span class="manager-badge-dot"></span>
+            Live waitlist data
+          </div>
+          <div class="manager-meta">
+            <span id="totalCount">Total users: <strong>—</strong></span>
+            <span id="lastUpdated">Last updated: <strong>—</strong></span>
+          </div>
+        </div>
+
+        <div class="leads-table-wrapper">
+          <div id="tableContainer" class="leads-table-scroll">
+            <div class="empty-state" id="loadingState">
+              Loading users, please wait…
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="manager.js"></script>
+  </body>
+</html>
